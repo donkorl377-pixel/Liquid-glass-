@@ -29,6 +29,7 @@ Free. For Android 5.0 and newer.
 - Music player with equalizer, and a screen recorder
 - Game space, assistant, screen time and daily app limits
 - Twi greetings and words
+- A new wallpaper each day from your own photos
 - Lite mode, daily Bible verse, and backup and restore
 
 Some features need extra permissions, and can behave differently from phone to phone.
@@ -37,4 +38,3 @@ Some features need extra permissions, and can behave differently from phone to p
 
 Developer: Lawrence  
 Problems or ideas: donkorl377@gmail.com
-
