@@ -29,6 +29,9 @@ Free. For Android 5.0 and newer.
 - Music player with equalizer, and a screen recorder
 - Game space, assistant, screen time and daily app limits
 - Twi greetings and words
+- Aurora, edge glow, theme sharing and a charging clock
+- Flip and word clocks, seasonal themes and fonts
+- Phone setup checker, neon icons and app opening effects
 - Music and photo widgets, and dock styles
 - Live effects, fireworks, wallpaper colours and a battery widget
 - A new wallpaper each day from your own photos
